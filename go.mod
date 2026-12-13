@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/ebitengine/purego v0.11.0
 	github.com/google/go-github/v91 v91.0.0
-	github.com/klauspost/compress v1.19.1
+	github.com/klauspost/compress v1.20.2
 	github.com/sagernet/sing v0.9.4-0.20260909041121-b9fce5efdd99
 	github.com/sagernet/sing-box v1.14.1-0.20260909122804-6a0539aa2812
 	github.com/sagernet/sing-tun v0.9.2-0.20260909122258-55f227c0ef76
